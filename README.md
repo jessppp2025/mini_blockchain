@@ -1,2 +1,4 @@
 # mini_blockchain
 mini区块链实现
+
+为了学习WEB3项目并深入理解底层的区块链技术，简单实现BTC的PoW、ETH的PoS和SOLANA的PoH。
